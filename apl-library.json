@@ -1,0 +1,20 @@
+{
+  "name": "pyramid_jinja2",
+  "package": "pyramid_jinja2",
+  "version": "1.0.0",
+  "title": "مكتبة pyramid_jinja2 — مكتبة pyramid_jinja2 للغة APL للغة APL",
+  "description": "مكتبة pyramid_jinja2 للغة APL. كلمات عربية للغة APL تلف حزمة pyramid_jinja2.",
+  "entry": "pyramid_jinja2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyramid_jinja2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyramid_jinja2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyramid_jinja2"
+}
