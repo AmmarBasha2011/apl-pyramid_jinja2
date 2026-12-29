@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة pyramid_jinja2 للغة APL
 
 مكتبة pyramid_jinja2 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyramid_jinja2`.
